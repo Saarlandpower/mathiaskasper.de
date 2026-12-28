@@ -16,3 +16,10 @@ Im SaarMesh-Fork dazugekommen: NINA-Warnungen inklusive Gefahreninformationen f�
 Vertretung für den alten SaarMesh-Bot (`@[SaarMesh-Bot]`-Befehle werden mitbeantwortet) und eine Telemetrie-Karte,
 die Repeater-Akkus an CoreScope meldet – daraus ist die eigenständige Integration
 [CoreScope Telemetry](/projekte/corescope-telemetry-ha/) entstanden.
+
+Seit November außerdem:
+
+- **Watchlist**: Schreibt ein beobachteter Absender, bekommt er eine Direktnachricht und Home Assistant wird informiert
+- **ACK-Messung**: Wie zuverlässig kommen die Direktnachrichten des Bots an? Reine Beobachtung, ohne zusätzlichen Funkverkehr
+- DWD-Wetterwarnungen lassen sich abschalten, NINA-Warnungen bleiben aktiv
+- Ortsnamen und Postleitzahlen beim Wetter werden zuerst in der eigenen Region gesucht

@@ -17,5 +17,9 @@ Unterseiten entstanden. Die Übersicht mit Live-Status gibt es unter
 - **Ausfall** – Repeater, die länger nicht gesehen wurden, mit Mail-Benachrichtigung für Paten
 - **Positionen** – Knoten mit vermutlich falscher Position
 - **Uhren** – Repeater mit falsch gehender Uhr
+- **Nachbarn** – welche Knoten jeder saarländische Repeater direkt erreicht
+- **Ausgangsquote** – wie viele Pakete eines Standorts mit mehreren Repeatern wirklich ins Netz hinauskommen
+- **Fernverbindungen** – wie gut Pakete aus Trier, Eifel, Köln, Speyer und Frankfurt/Mainz ankommen
+- **SF7 oder SF8?** – Auswertung vom Dezember 2026, was ein Wechsel des Spreading Factors brächte, plus laufender SF-Test
 - **Tropo** – Vorhersage für Überreichweiten auf Basis von Wetterdaten
 - **Statistik** – Nachrichten, Companions, Repeater und Adverts im Verlauf
